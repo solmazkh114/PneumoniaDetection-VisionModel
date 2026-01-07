@@ -1,6 +1,6 @@
 # PneumoniaDetection-VisionModel
 
-In this project, I developed and trained a computer vision–based machine learning model to predict whether pneumonia is present in a given chest X-ray image. The dataset was sourced from a Kaggle competition, and all training and experimentation were conducted using Kaggle’s GPU resources.
+In this project, I developed and trained a computer vision–based machine learning model to predict whether pneumonia is present in a given chest X-ray image. The dataset was sourced from a [Kaggle competition](https://www.kaggle.com/competitions/rsna-pneumonia-detection-challenge/overview), and all training and experimentation were conducted using Kaggle’s GPU resources.
 
 ## Main Challenge: Class Imbalance
 
